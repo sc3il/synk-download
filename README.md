@@ -35,8 +35,8 @@ Without an installer program:
 
 1. Open After Effects (a project with a composition) or Premiere Pro (a project with a sequence).
 2. **Window > Extensions > Synk**.
-3. Click **Sign in**, type the email you bought with and press **Send code**.
-4. Type the 6-digit code from the email and press **Sign in**.
+3. Type the email you bought with and press **Continue**.
+4. Type the 6-digit code from the email and press **Open Synk**.
 5. The first time, Synk unlocks its sound library in a few seconds. Then press **Generate**.
 
 You stay signed in. Without internet Synk keeps working for 3 days after it last saw your plan.
@@ -45,7 +45,7 @@ You stay signed in. Without internet Synk keeps working for 3 days after it last
 
 | What you see | What to do |
 |---|---|
-| "There is no Synk plan on this e-mail yet" | Use the email you bought with, or write to us |
+| Synk asks you to pick a plan, but you already have one | Sign in with the email you bought with, or write to us |
 | "That code is not right" / "no longer valid" | Type it again, or ask for a new code |
 | "No connection" | Check the internet and try again |
 | Synk is not in Window > Extensions | The app was open during the install: restart it. Still missing: install again with both apps closed |
