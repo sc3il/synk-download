@@ -1,0 +1,13 @@
+{
+ "mac": {
+  "version": "0.3.5",
+  "url": "https://github.com/sc3il/synk-download/releases/download/v0.3.5/Synk-0.3.5-mac.zxp",
+  "size": 211580665,
+  "sha256": "bbaf5634b5a9edfcdc3e9e3a0d46938e930c8a4141e2697cc7e42ab20dd4b4f4",
+  "notes": [
+   "Standard style for tutorials: quiet whooshes on camera moves, a click on every click",
+   "Synk tells you when an update is out",
+   "Works even when a firewall blocks After Effects or Premiere Pro"
+  ]
+ }
+}
