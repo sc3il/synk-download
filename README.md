@@ -17,8 +17,10 @@ Intel Macs are not supported. Older versions are on the [Releases](https://githu
 
 1. Close After Effects and Premiere Pro.
 2. Install **ZXP/UXP Installer** from aescripts.com if you don't have it (free, Windows and Mac).
+   On a Mac use its latest version: if it offers an update when it opens, take it.
 3. Drag the `.zxp` for your computer onto its window and wait for "Installation successful".
    On a Mac it may ask for your password: it installs for all users of the Mac.
+   If it says "No application compatible with Synk was found", press **Install**: Synk works in the newest After Effects and Premiere Pro.
 
 Without an installer program:
 - **Windows:** rename the file to `.zip`, unpack it, and put the unpacked folder at
@@ -47,9 +49,11 @@ You stay signed in. Without internet Synk keeps working for 3 days after it last
 |---|---|
 | Synk asks you to pick a plan, but you already have one | Sign in with the email you bought with, or write to us |
 | "That code is not right" / "no longer valid" | Type it again, or ask for a new code |
-| "No connection" | Check the internet and try again |
+| "No connection" | Check the internet and try again. A firewall that blocks After Effects or Premiere Pro is fine: Synk goes round it by itself |
 | Synk is not in Window > Extensions | The app was open during the install: restart it. Still missing: install again with both apps closed |
 | "This Synk is the Windows installer" (or "the Mac installer") | Install the file for your computer (`-win` or `-mac`) |
+| Mac: ZXP/UXP Installer says "Installation failed" | Update it to its latest version (it offers the update when it opens), then install again |
+| Mac: a window says "python3" was not opened (Synk 0.3.4 or older) | Press **Done**, not Move to Bin, and update Synk. If it was moved to the Bin, install Synk again |
 | Mac: "Synk's Python could not start" | Remove Synk and install again with ZXP/UXP Installer, or with the Terminal commands above |
 
 Help: **8bit16brain@gmail.com**
