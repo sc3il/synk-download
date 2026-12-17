@@ -5,12 +5,9 @@ Get a plan at [8bitbrain.store/products/synk](https://8bitbrain.store/products/s
 
 ## Download
 
-| Your computer | Installer |
-|---|---|
-| Windows 10 or 11 | [Synk-win.zxp](https://github.com/sc3il/synk-download/releases/latest/download/Synk-win.zxp) |
-| Mac with Apple silicon (M1 or newer) | [Synk-mac.zxp](https://github.com/sc3il/synk-download/releases/latest/download/Synk-mac.zxp) |
+**[Download Synk](https://github.com/sc3il/synk-download/releases/latest/download/Synk.zxp)** (about 250 MB)
 
-Each file is about 210 MB and works in both After Effects 2022+ and Premiere Pro 2022+.
+One file for Windows 10 or 11 and for a Mac with Apple silicon (M1 or newer), for After Effects 2022+ and Premiere Pro 2022+.
 Intel Macs are not supported. Older versions are on the [Releases](https://github.com/sc3il/synk-download/releases) page.
 
 ## Install (about 5 minutes)
@@ -18,7 +15,7 @@ Intel Macs are not supported. Older versions are on the [Releases](https://githu
 1. Close After Effects and Premiere Pro.
 2. Install **ZXP/UXP Installer** from aescripts.com if you don't have it (free, Windows and Mac).
    On a Mac use its latest version: if it offers an update when it opens, take it.
-3. Drag the `.zxp` for your computer onto its window and wait for "Installation successful".
+3. Drag the `.zxp` onto its window and wait for "Installation successful".
    On a Mac it may ask for your password: it installs for all users of the Mac.
    If it says "No application compatible with Synk was found", press **Install**: Synk works in the newest After Effects and Premiere Pro.
 
@@ -30,7 +27,7 @@ Without an installer program:
 
   ```
   mkdir -p ~/Library/Application\ Support/Adobe/CEP/extensions/com.sfxauto.panel
-  unzip -q ~/Downloads/Synk-mac.zxp -d ~/Library/Application\ Support/Adobe/CEP/extensions/com.sfxauto.panel
+  unzip -q ~/Downloads/Synk.zxp -d ~/Library/Application\ Support/Adobe/CEP/extensions/com.sfxauto.panel
   ```
 
 ## Sign in
@@ -51,7 +48,7 @@ You stay signed in. Without internet Synk keeps working for 3 days after it last
 | "That code is not right" / "no longer valid" | Type it again, or ask for a new code |
 | "No connection" | Check the internet and try again. A firewall that blocks After Effects or Premiere Pro is fine: Synk goes round it by itself |
 | Synk is not in Window > Extensions | The app was open during the install: restart it. Still missing: install again with both apps closed |
-| "This Synk is the Windows installer" (or "the Mac installer") | Install the file for your computer (`-win` or `-mac`) |
+| "This Synk is the Windows installer" (or "the Mac installer") | That was an older file for one system. Download Synk again: the new file works on both |
 | Mac: ZXP/UXP Installer says "Installation failed" | Update it to its latest version (it offers the update when it opens), then install again |
 | Mac: a window says "python3" was not opened (Synk 0.3.4 or older) | Press **Done**, not Move to Bin, and update Synk. If it was moved to the Bin, install Synk again |
 | Mac: "Synk's Python could not start" | Remove Synk and install again with ZXP/UXP Installer, or with the Terminal commands above |
