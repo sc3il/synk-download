@@ -1,13 +1,24 @@
 {
  "mac": {
-  "version": "0.3.5",
-  "url": "https://github.com/sc3il/synk-download/releases/download/v0.3.5/Synk-0.3.5-mac.zxp",
-  "size": 211580665,
-  "sha256": "bbaf5634b5a9edfcdc3e9e3a0d46938e930c8a4141e2697cc7e42ab20dd4b4f4",
+  "version": "0.3.7",
+  "url": "https://github.com/sc3il/synk-download/releases/download/v0.3.7/Synk-0.3.7.zxp",
+  "size": 249604975,
+  "sha256": "884e9889639efa38de59be23a74af1ac7ac2ef23c1f6bf2b881604b7488b0bea",
   "notes": [
-   "Standard style for tutorials: quiet whooshes on camera moves, a click on every click",
-   "Synk tells you when an update is out",
-   "Works even when a firewall blocks After Effects or Premiere Pro"
+   "Generate now writes the sound for your film: it watches the frames and makes each sound to fit",
+   "Deep Generate or Quick Generate. Reroll and swapping a sound are free",
+   "One installer for Windows and Mac"
+  ]
+ },
+ "win": {
+  "version": "0.3.7",
+  "url": "https://github.com/sc3il/synk-download/releases/download/v0.3.7/Synk-0.3.7.zxp",
+  "size": 249604975,
+  "sha256": "884e9889639efa38de59be23a74af1ac7ac2ef23c1f6bf2b881604b7488b0bea",
+  "notes": [
+   "Generate now writes the sound for your film: it watches the frames and makes each sound to fit",
+   "Deep Generate or Quick Generate. Reroll and swapping a sound are free",
+   "One installer for Windows and Mac"
   ]
  }
 }
